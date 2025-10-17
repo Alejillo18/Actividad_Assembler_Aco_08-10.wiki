@@ -10,7 +10,7 @@
 
 4- Implementar en linux. De no tener uno, usar Google Colab.
 
-5- Pegar las sentencias usadas en linux para compilar y linkear. Lo hizo Uziel. 
+5- Pegar las sentencias usadas en linux para compilar y linkear.
 
 6- Investigar y agregar sentencias para ingresar valores por teclado en un par de ejercicios.
 
